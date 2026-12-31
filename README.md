@@ -1,3 +1,8 @@
+#### 🚨 Important Note
+Your homelab should be the environment where you discover what you need to learn, not something you postpone until you feel sufficiently prepared.
+
+<hr>
+
 # Homelab
 
 Infrastructure for a Proxmox-based homelab. VMs for Kubernetes are provisioned with Terraform; Terraform state is stored on a MinIO LXC on the same cluster.
